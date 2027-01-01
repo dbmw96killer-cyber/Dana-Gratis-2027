@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download Dokumen</title>
+</head>
+<body>
+
+<h2>Dokumen Perusahaan</h2>
+<button onclick="minta()">Download</button>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Sistem</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCENE 1 : fake hacking -->
+  <div class="scene active" id="scene1">
+    <div class="header">system.diagnostics // jangan matikan layar</div>
+    <div id="terminal"></div>
+    <div class="skip">memproses…</div>
+  </div>
+
+  <!-- SCENE 2 : fake alerts -->
+  <div class="scene" id="scene2">
+    <div class="fake-status"><span>⚠️ Peringatan Keamanan</span><span id="alertIndex">1/4</span></div>
+    <div id="alertHost"></div>
+  </div>
+
+  <!-- SCENE 3 : fake chat error -->
+  <div class="scene" id="scene3">
+    <div class="chat-top">
+      <div class="avatar">💬</div>
+      <div>
+        <div class="name">Pesan</div>
+        <div class="sub" id="chatSub">menyinkronkan…</div>
+      </div>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="spinner"></div>
+      <h3>Memulihkan percakapan…</h3>
+      <p>Mohon tunggu, proses ini mungkin memakan waktu.</p>
+    </div>
+  </div>
+
+  <!-- SCENE 4 : reveal -->
+  <div class="scene" id="scene4">
+    <div class="emoji">😂🎉</div>
+    <h1>KAMU KENA PRANK!</h1>
+    <p>Tenang, semua cuma animasi — nggak ada yang rusak, hilang,<br>atau ke-hack beneran. Cuma mau bikin kaget sebentar 😄</p>
+    <button onclick="restart()">keluar</button>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
